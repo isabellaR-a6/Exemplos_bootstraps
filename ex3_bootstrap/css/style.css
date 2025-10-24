@@ -1,0 +1,47 @@
+
+/*Resolução XS*/
+h1{
+    color: tomato;
+}
+
+.Container{
+   background-color: dodgerblue;
+
+}
+
+.Container-fluid{
+    background-color: coral;
+}
+
+.Container-sm{
+    border: 2px solid green;
+}
+
+.Container-md{
+    border: 2px solid rgb(236, 4, 221);
+}
+    
+.Container-lg{
+    border: 2px solid rgb(255, 255, 8);
+}
+
+/*Resolução SM >=576px*/
+@media (min-width: 576px){
+    h1{
+        color: blue;
+    }
+}
+
+/*Resolução MD >=768px*/
+@media (min-width: 768px){
+    h1{
+        color: green;
+    }
+}
+
+/*Resolução LG >= 1200px*/
+@media (min-width: 1200px){
+    h1{
+        color: pink;
+    }
+}
