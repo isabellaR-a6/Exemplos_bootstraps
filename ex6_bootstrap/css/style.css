@@ -1,0 +1,20 @@
+.container{
+    border: 5px dotted blue;
+    padding: 10px;
+    margin-top: 50px;
+}
+.row{
+    border: 5px solid black;
+    height: 200px;
+    padding: 10px;
+    margin: 0;
+}
+.col, .col-3, .col-4{
+    border: 5px dotted red;
+    height: 50px;
+    margin: 0;
+}
+
+#Largura{
+    max-width: 500px;
+}

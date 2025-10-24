@@ -1,0 +1,18 @@
+.Container{
+    border: 5px dotted rgb(9, 0, 87);
+    padding: 10px;
+    margin-top: 70px;
+}
+
+.row{
+    border: 5px solid black;
+    height: 200px;
+    padding: 10px;
+    margin: 0%;
+}
+
+.col{
+    border: 5px dotted red;
+    height: 50px;
+    margin: 0%;
+}
